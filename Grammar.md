@@ -1,4 +1,4 @@
-To comply with Schitte Standardization, use the following pronunciation standards:
+To comply with Schitte Standardization, use the following pronunciation guide:
 
 - Use Oxford commas
 
